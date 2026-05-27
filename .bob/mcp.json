@@ -3,7 +3,11 @@
     "jira": {
       "command": "node",
       "args": ["./jira-mcp-server/build/index.js"],
-      "env": {},
+      "env": {
+        "JIRA_HOST": "chauhanbvivek.atlassian.net",
+        "JIRA_EMAIL": "chauhanbvivek@gmail.com",
+        "JIRA_API_TOKEN": "[REDACTED - Contact instructor for credentials]"
+      },
       "alwaysAllow": ["search_issues"]
     }
   }

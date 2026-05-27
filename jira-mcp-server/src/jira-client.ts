@@ -1,4 +1,5 @@
 import axios, { AxiosInstance, AxiosError } from 'axios';
+import https from 'https';
 import { JiraErrorResponse } from './types.js';
 
 export class JiraClient {
@@ -29,6 +30,9 @@ export class JiraClient {
         'Content-Type': 'application/json',
       },
       timeout: 30000,
+      httpsAgent: new https.Agent({
+        rejectUnauthorized: false
+      })
     });
 
     // Add response interceptor for error handling
