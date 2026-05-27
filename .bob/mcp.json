@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "jira": {
+      "command": "node",
+      "args": ["./jira-mcp-server/build/index.js"],
+      "env": {},
+      "alwaysAllow": ["search_issues"]
+    }
+  }
+}
+
+
